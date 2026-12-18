@@ -1,6 +1,6 @@
 # Release manifest
 
-Generated 2026-11-19 13:11. Paths are relative to the release root. SHA256 is the full digest.
+Generated 2026-12-18 14:34. Paths are relative to the release root. SHA256 is the full digest.
 
 ## Module hashes
 
@@ -22,7 +22,7 @@ Full SHA256 of each library module as recorded in the pilot gate record before t
 
 | Path | Role | Bytes | SHA256 |
 |---|---|---|---|
-| README.md | release README | 63748 | fc6426806f1eed90b2020e481e53e0cdc9ab3d91d8071ee9314e11c6277701f4 |
+| README.md | release README | 63818 | 6725c0576efd6c54f656cc2c8cd3047b153d7058fcdf3ce3352b040b0f967426 |
 | LICENSE.txt | license | 988 | 3123f0562c88cad367db849d2655031f6b7e13d421403fa5b5f71ad8edc39abb |
 | .gitignore | git ignore rules | 35 | 41890ca979527e3984a3616488c11cd8634d16d900a8308606d7e062cdd0ed54 |
 | .gitattributes | git attributes, every file stored byte for byte | 9 | 8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992 |
@@ -40,7 +40,7 @@ Full SHA256 of each library module as recorded in the pilot gate record before t
 | notebooks/V3 Benchmarks 2080.ipynb | benchmark notebook, 2080 | 297246 | 89c86833deae2dd165dd75e7f4dc4997398f60f042da1787e6ff7657878fb34d |
 | notebooks/V3 Benchmarks H100.ipynb | benchmark notebook, H100 | 280375 | b9426a038ede7c4c3a3cc06b4b30a1baa38ff3fd26d7019347a898d95e0493c3 |
 | notebooks/V3 Pilot 2080.ipynb | pilot notebook | 174694 | 3451a59fa0717f376da69c5b761710e1f3636bd1b4f5383c8f246f1bd4331643 |
-| notebooks/V3_Benchmarks_Tables.ipynb | tables, paragraph and figure notebook | 169903 | 3a197d27ccc9a5187f1c1635deb3163809a0e6c236ed87903a57aa145c8f03ff |
+| notebooks/V3_Benchmarks_Tables.ipynb | tables, paragraph and figure notebook | 170711 | 630d1c956920bb3669878b7a1e4781a8657f5a8da6051524973607bd243dd299 |
 | inputs/v2_fixed_size_run_comparison_attention_n300_M64000.pkl.lz4 | benchmark inputs | 5500887 | 2c465e03354342bb41455e6fbcfdda4e3e07c043cf757b7a92b0689829fbef8e |
 | inputs/v2_fixed_size_run_comparison_attention_n496_M64000.pkl.lz4 | benchmark inputs | 8538001 | 1f854c8f5390551002dae75167e71f7981e4a95ecd06be90d549e96bcc53db8d |
 | inputs/v2_limited_sharing_control_attention_n300_M64000.pkl.lz4 | benchmark inputs | 9343038 | 1d8c93617f2806604694c75d2c1bee022cf6d0586cb919f70a385a39854bb9ea |
@@ -63,8 +63,8 @@ Full SHA256 of each library module as recorded in the pilot gate record before t
 | results/h100_v3/section7_benchmarks_H100.pkl.lz4 | benchmark results, H100 | 120794 | 0081c91c8e619e13a82e62ea6bf7699c24314725ee27fe9e2b77e4bc69eeb133 |
 | results/tables/derived.pkl.lz4 | generated benchmark tables, paragraph, figure and derived views | 17336 | 83f5153e25a3f271b9871d4bff87db51a0bfeee58099406017c475a308c124e1 |
 | results/tables/derived_best_mode.pkl.lz4 | generated benchmark tables, paragraph, figure and derived views | 6415 | 46af91304c13d08e70747793fec0c1308846170ccbd6526ab00fcaf4ad1d21b0 |
-| results/tables/fig1_speedup.png | generated benchmark tables, paragraph, figure and derived views | 89338 | 52f2fb3cf18517f94febed83c3d323ae519a5dc329d358a6d86bbd2afdc4cb39 |
-| results/tables/fig2_memory.png | generated benchmark tables, paragraph, figure and derived views | 107713 | 9b54e9c2378b0ed068af57777d79d29c3b6a3a7791ff7d89d295e3a7d5a02a58 |
+| results/tables/fig1_speedup.png | generated benchmark tables, paragraph, figure and derived views | 91119 | 564c27392849c9196527adcad0de1730d82d8cdc1ebdccbc02f0c4545b86d858 |
+| results/tables/fig2_memory.png | generated benchmark tables, paragraph, figure and derived views | 109753 | 3ada57ba107cf796c4637153e3b2f21f4eea0b500986c6ab74cbd8714e064730 |
 | results/tables/paragraph.tex | generated benchmark tables, paragraph, figure and derived views | 1670 | 8f978c5b973c189d20536a7f9751f460583465c800a89835f0e6c54cdc2f9971 |
 | results/tables/tab_boundary.tex | generated benchmark tables, paragraph, figure and derived views | 1454 | d8641501359dfb07afcd641f4886b7e724b44dcd230c091f935aeefd1a966a5e |
 | results/tables/tab_ceiling.tex | generated benchmark tables, paragraph, figure and derived views | 908 | 1dc9c76f8be47042703d137f38f0991891dcef1bbafa5a4545963e87fd5187f7 |
